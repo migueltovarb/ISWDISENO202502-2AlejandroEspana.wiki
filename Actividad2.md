@@ -56,23 +56,12 @@
 | Entradas   | ID del pedido, estado del pedido. |
 | Resultados | El usuario recibe notificaciones del estado de su pedido en tiempo real. |
 
-| Nombre     | RF-005: Asignación y Entrega de Pedidos |
-|------------|------------------------------------------|
-| Resumen    | El sistema asignará pedidos a repartidores disponibles, quienes podrán aceptar/rechazar y registrar la entrega. |
-| Entradas   | ID del pedido, ubicación del repartidor, confirmación de entrega. |
-| Resultados | El pedido cambia de estado a "en camino" y luego a "entregado". |
-
 | Nombre     | RF-006: Pagos en Línea |
 |------------|------------------------|
 | Resumen    | Los usuarios podrán pagar pedidos mediante tarjeta, billeteras digitales u otros métodos electrónicos. |
 | Entradas   | Método de pago, datos de tarjeta o billetera, monto del pedido. |
 | Resultados | El pago se procesa, se actualiza el estado del pedido y se registra en el sistema. |
 
-| Nombre     | RF-007: Notificaciones |
-|------------|------------------------|
-| Resumen    | La aplicación enviará notificaciones a usuarios, restaurantes y repartidores sobre el estado de los pedidos. |
-| Entradas   | Evento del pedido (aceptado, rechazado, en preparación, en camino, entregado). |
-| Resultados | El sistema envía la notificación push en tiempo real al actor correspondiente. |
 
 ## Libros
 
