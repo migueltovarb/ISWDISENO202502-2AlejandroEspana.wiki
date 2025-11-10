@@ -16,10 +16,10 @@
 
 ## [HU009](https://github.com/migueltovarb/ISWDISENO202502-2AlejandroEspana/issues/9)
 
-## [HU10](https://github.com/migueltovarb/ISWDISENO202502-2AlejandroEspana/issues/10)
+## [HU010](https://github.com/migueltovarb/ISWDISENO202502-2AlejandroEspana/issues/10)
 
-## [HU11](https://github.com/migueltovarb/ISWDISENO202502-2AlejandroEspana/issues/11)
+## [HU011](https://github.com/migueltovarb/ISWDISENO202502-2AlejandroEspana/issues/11)
 
-## [HU12](https://github.com/migueltovarb/ISWDISENO202502-2AlejandroEspana/issues/12)
+## [HU012](https://github.com/migueltovarb/ISWDISENO202502-2AlejandroEspana/issues/12)
 
-## [HU13](https://github.com/migueltovarb/ISWDISENO202502-2AlejandroEspana/issues/13)
+## [HU013](https://github.com/migueltovarb/ISWDISENO202502-2AlejandroEspana/issues/13)
