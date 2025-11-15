@@ -2,7 +2,7 @@
 - [[Introducción]]
 - [[Escenarios de Calidad]]
 - [[Historias De Usuario]]
-- [[Levantamiento De Requerimientos Parkiya]]
+- [[Levantamiento De Requerimientos ParkiYa]]
 
 ## ⚙️ Desarrollo
 - [[Config del Proyecto]]
