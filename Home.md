@@ -18,7 +18,7 @@ El sistema se enfoca en ofrecer una experiencia fluida al usuario final (Cliente
 
 ## Características y Funcionalidades Clave
 
-## Para Clientes
+### Para Clientes
 -Consulta de Disponibilidad y Reserva: Búsqueda en tiempo real de cupos.
 
 -Generación de QR: Obtención de un Código QR único como pase de acceso al confirmar la reserva.
