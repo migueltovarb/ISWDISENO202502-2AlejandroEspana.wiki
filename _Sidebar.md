@@ -1,5 +1,4 @@
 ## 📚 Documentación
-- [[Introducción]]
 - [[Escenarios de Calidad]]
 - [[Historias De Usuario]]
 - [[Levantamiento De Requerimientos ParkiYa]]
