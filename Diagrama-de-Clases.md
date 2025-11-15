@@ -1,1 +1,1 @@
-[("[https://github.com/user-attachments/assets/16fcb1c0-7053-4131-9163-c76deb7ff8b1"](https://github.com/migueltovarb/ISWDISENO202502-](https://github.com/migueltovarb/ISWDISENO202502-2AlejandroEspana/blob/main/Diagramas/DiagramaClases.png)
+[go](https://github.com/migueltovarb/ISWDISENO202502-2AlejandroEspana/blob/main/Diagramas/DiagramaClases.png)
