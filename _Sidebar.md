@@ -1,6 +1,6 @@
 ## 📚 Documentación
 - [[Introducción]]
-- [[Arquitectura]]
+- [[Escenarios de Calidad]]
 - [[Casos de Uso]]
 
 ## ⚙️ Desarrollo
