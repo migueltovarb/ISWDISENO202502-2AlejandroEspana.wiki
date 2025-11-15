@@ -6,6 +6,7 @@
 - [[Mockups historias de Usuario]]
 ## 📊 Diagramas
 - [Diagrama de Clases](https://github.com/migueltovarb/ISWDISENO202502-2AlejandroEspana/blob/main/Diagramas/DiagramaClases.png)
+- [[Diagrama de Contexto]]
 ## ⚙️ Desarrollo
 - [[Config del Proyecto]]
 - [[Estructura del Código]]
