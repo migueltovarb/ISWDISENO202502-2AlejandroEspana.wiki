@@ -1,7 +1,7 @@
 ## 📚 Documentación
 - [[Introducción]]
 - [[Escenarios de Calidad]]
-- [[Casos de Uso]]
+- [[Historias De Usuario]]
 
 ## ⚙️ Desarrollo
 - [[Config del Proyecto]]
