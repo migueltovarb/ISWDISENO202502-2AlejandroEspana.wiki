@@ -8,38 +8,38 @@ El sistema se enfoca en ofrecer una experiencia fluida al usuario final (Cliente
 
 ## Objetivos Principales
 
-### Digitalizar la Reserva: Permitir a los clientes consultar la disponibilidad de espacio y realizar reservas de manera anticipada a través de una aplicación móvil o web.
+-Digitalizar la Reserva: Permitir a los clientes consultar la disponibilidad de espacio y realizar reservas de manera anticipada a través de una aplicación móvil o web.
 
-###Agilizar el Acceso: Implementar un sistema de control de acceso rápido y seguro basado en Códigos QR.
+-Agilizar el Acceso: Implementar un sistema de control de acceso rápido y seguro basado en Códigos QR.
 
-###Integración de Pagos: Facilitar el pago en línea de las reservas, integrándose con pasarelas de pago externas.
+-Integración de Pagos: Facilitar el pago en línea de las reservas, integrándose con pasarelas de pago externas.
 
-###Control y Reporte: Ofrecer a los administradores y supervisores herramientas para configurar tarifas, gestionar usuarios y generar reportes detallados de ocupación y facturación.
+-Control y Reporte: Ofrecer a los administradores y supervisores herramientas para configurar tarifas, gestionar usuarios y generar reportes detallados de ocupación y facturación.
 
 ## Características y Funcionalidades Clave
 
-##Para Clientes
-###Consulta de Disponibilidad y Reserva: Búsqueda en tiempo real de cupos.
+## Para Clientes
+-Consulta de Disponibilidad y Reserva: Búsqueda en tiempo real de cupos.
 
-###Generación de QR: Obtención de un Código QR único como pase de acceso al confirmar la reserva.
+-Generación de QR: Obtención de un Código QR único como pase de acceso al confirmar la reserva.
 
-###Pagos Seguros: Opción de pagar en línea a través de la pasarela de pagos.
+-Pagos Seguros: Opción de pagar en línea a través de la pasarela de pagos.
 
-###Recordatorios: Recepción de notificaciones (correo/SMS) sobre su reserva.
+-Recordatorios: Recepción de notificaciones (correo/SMS) sobre su reserva.
 
-##Para Operadores y Personal de Parqueadero
-###Validación de Acceso: Escaneo y validación del Código QR en el punto de entrada/salida.
+### Para Operadores y Personal de Parqueadero
+-Validación de Acceso: Escaneo y validación del Código QR en el punto de entrada/salida.
 
-###Registro de Transacciones: Envío de datos de transacción al sistema.
+-Registro de Transacciones: Envío de datos de transacción al sistema.
 
-##Para Administradores y Supervisores
-###Configuración Maestra: Gestión de tarifas, horarios y perfiles de usuario.
+### Para Administradores y Supervisores
+-Configuración Maestra: Gestión de tarifas, horarios y perfiles de usuario.
 
-###Gestión de Reservas: Capacidad para anular o reprogramar reservas.
+-Gestión de Reservas: Capacidad para anular o reprogramar reservas.
 
-###Reportes de Negocio: Consulta de reportes de ocupación, facturación y desempeño.
+-Reportes de Negocio: Consulta de reportes de ocupación, facturación y desempeño.
 
-##Arquitectura del Sistema
+### Arquitectura del Sistema
 El proyecto PakiYa sigue un modelo de arquitectura por capas (Controladores, Servicios, Repositorios) y se basa en una arquitectura de componentes modulares, facilitando el desarrollo y el mantenimiento.
 Capa | Componente Clave | Tecnologías Relacionadas
 -- | -- | --
