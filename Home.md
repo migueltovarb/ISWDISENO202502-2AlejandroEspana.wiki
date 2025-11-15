@@ -39,7 +39,7 @@ El sistema se enfoca en ofrecer una experiencia fluida al usuario final (Cliente
 
 -Reportes de Negocio: Consulta de reportes de ocupación, facturación y desempeño.
 
-### Arquitectura del Sistema
+## Arquitectura del Sistema
 El proyecto PakiYa sigue un modelo de arquitectura por capas (Controladores, Servicios, Repositorios) y se basa en una arquitectura de componentes modulares, facilitando el desarrollo y el mantenimiento.
 Capa | Componente Clave | Tecnologías Relacionadas
 -- | -- | --
